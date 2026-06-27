@@ -28,7 +28,7 @@ Jobicy Remote Jobs API
 
 ```bash
 npm install
-npm run serve
+npm run dev
 ```
 
 ## Project Status
